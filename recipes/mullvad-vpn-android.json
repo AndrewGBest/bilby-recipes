@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "mullvad-vpn-android",
+  "name": "Mullvad VPN",
+  "summary": "A VPN that asks for no email address or name. The version from Mullvad's own website.",
+  "author": "Mullvad VPN",
+  "homepage": "https://mullvad.net/download/vpn/android",
+  "license": "GPL-3.0-or-later",
+  "icon": "https://mullvad.net/apple-touch-icon.png",
+  "hosts": [
+    "mullvad.net"
+  ],
+  "version": {
+    "redirect": "https://mullvad.net/download/app/apk/latest",
+    "find": "MullvadVPN-([0-9.]+)\\.apk"
+  },
+  "files": [
+    {
+      "url": {
+        "redirect": "https://mullvad.net/download/app/apk/latest"
+      }
+    }
+  ]
+}

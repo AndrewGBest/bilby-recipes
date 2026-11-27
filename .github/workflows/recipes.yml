@@ -1,0 +1,99 @@
+# Follows every recipe against the real websites, and publishes them as the one list
+# that Bilby fetches.
+#
+# * A pull request: is each recipe well formed, and does it find its app?
+# * A change to main: publish the list, then check as above.
+# * Once a day: check, and open an issue naming the recipes that stopped working.
+name: Recipes
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: recipes-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  recipes:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+
+      # Bilby's own command-line program does the reading, so that what is checked
+      # here is exactly what a device will do.
+      - name: Fetch bilby-cli from Bilby's newest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/bilby"
+          gh release download --repo AndrewGBest/Bilby --pattern 'bilby-v*-x86_64-unknown-linux-gnu.tar.gz' --dir "$RUNNER_TEMP/bilby"
+          tar -xzf "$RUNNER_TEMP"/bilby/*.tar.gz -C "$RUNNER_TEMP/bilby" --strip-components=1
+          "$RUNNER_TEMP/bilby/bilby-cli" --version
+          echo "BILBY=$RUNNER_TEMP/bilby/bilby-cli" >> "$GITHUB_ENV"
+          # Recipes came to Bilby after 0.1.43. Until a release that reads them is
+          # out there is nothing to check with, and this says so instead of failing.
+          if "$RUNNER_TEMP/bilby/bilby-cli" --help | grep -q 'recipe check'; then
+            echo "READY=1" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Bilby's newest release does not read recipes yet, so nothing was checked or published."
+          fi
+
+      # Well formed, each named after its id, and none twice. A broken file stops
+      # here, before anything is published.
+      - name: Put the list together
+        if: env.READY == '1'
+        run: '"$BILBY" recipe index recipes "$RUNNER_TEMP/index.json"'
+
+      - name: Publish the list
+        if: env.READY == '1' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          work="$RUNNER_TEMP/published"
+          mkdir -p "$work" && cd "$work"
+          git init -q -b published
+          cp "$RUNNER_TEMP/index.json" index.json
+          printf '%s\n' "The list Bilby fetches, put together from the recipes on main at $GITHUB_SHA. Do not edit it here." > README.md
+          git add index.json README.md
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "The recipes as of $GITHUB_SHA"
+          # One commit, replaced each time: the branch is an output, not a history.
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" published
+
+      - name: Follow every recipe against the real websites
+        id: follow
+        if: env.READY == '1'
+        run: |
+          set -o pipefail
+          "$BILBY" recipe check recipes/*.json 2>&1 | tee "$RUNNER_TEMP/check.txt"
+
+      # Only the daily run opens an issue: a pull request shows its own failure.
+      - name: Say which recipes stopped working
+        if: failure() && steps.follow.conclusion == 'failure' && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The daily check could not follow these recipes. Their websites have probably changed."
+            echo
+            echo '```'
+            grep -A3 '^✗' "$RUNNER_TEMP/check.txt" | head -c 6000
+            echo '```'
+            echo
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > "$RUNNER_TEMP/issue.md"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Recipes that need mending"' --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/issue.md"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Recipes that need mending" --body-file "$RUNNER_TEMP/issue.md"
+          fi

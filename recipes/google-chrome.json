@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "google-chrome",
+  "name": "Google Chrome",
+  "summary": "Google's web browser, as the package Google itself publishes.",
+  "author": "Google",
+  "homepage": "https://www.google.com/chrome/",
+  "icon": "https://www.google.com/chrome/static/images/favicons/favicon-96x96.png",
+  "hosts": [
+    "google.com",
+    "versionhistory.googleapis.com"
+  ],
+  "version": {
+    "json": "https://versionhistory.googleapis.com/v1/chrome/platforms/linux/channels/stable/versions?pageSize=1",
+    "at": "versions.0.version"
+  },
+  "files": [
+    {
+      "name": "google-chrome-stable_{version}_amd64.deb",
+      "url": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb"
+    },
+    {
+      "name": "google-chrome-stable-{version}.x86_64.rpm",
+      "url": "https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm"
+    }
+  ]
+}

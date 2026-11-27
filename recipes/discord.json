@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "discord",
+  "name": "Discord",
+  "summary": "Voice, video and text chat for communities and friends.",
+  "author": "Discord",
+  "homepage": "https://discord.com/download",
+  "hosts": [
+    "discord.com",
+    "discordapp.net"
+  ],
+  "version": {
+    "redirect": "https://discord.com/api/download?platform=linux&format=deb",
+    "find": "/linux/x64/([0-9.]+)/"
+  },
+  "files": [
+    {
+      "name": "discord-{version}-amd64.deb",
+      "url": {
+        "redirect": "https://discord.com/api/download?platform=linux&format=deb"
+      }
+    },
+    {
+      "name": "discord-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "redirect": "https://discord.com/api/download?platform=linux&format=tar.gz"
+      }
+    }
+  ]
+}

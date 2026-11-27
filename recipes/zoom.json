@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "zoom",
+  "name": "Zoom",
+  "summary": "Video meetings, calls and chat.",
+  "author": "Zoom Communications",
+  "homepage": "https://zoom.us/download",
+  "hosts": [
+    "zoom.us"
+  ],
+  "version": {
+    "redirect": "https://zoom.us/client/latest/zoom_amd64.deb",
+    "find": "/prod/([0-9.]+)/"
+  },
+  "files": [
+    {
+      "name": "zoom-{version}-amd64.deb",
+      "url": "https://zoom.us/client/latest/zoom_amd64.deb"
+    },
+    {
+      "name": "zoom-{version}-x86_64.rpm",
+      "url": "https://zoom.us/client/latest/zoom_x86_64.rpm"
+    }
+  ]
+}

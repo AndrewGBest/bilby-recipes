@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "mullvad-vpn",
+  "name": "Mullvad VPN",
+  "summary": "A VPN that asks for no email address or name.",
+  "author": "Mullvad VPN",
+  "homepage": "https://mullvad.net/download/vpn/linux",
+  "license": "GPL-3.0-or-later",
+  "icon": "https://mullvad.net/apple-touch-icon.png",
+  "hosts": [
+    "mullvad.net"
+  ],
+  "version": {
+    "redirect": "https://mullvad.net/download/app/deb/latest",
+    "find": "MullvadVPN-([0-9.]+)_amd64"
+  },
+  "files": [
+    {
+      "url": {
+        "redirect": "https://mullvad.net/download/app/deb/latest"
+      }
+    },
+    {
+      "url": {
+        "redirect": "https://mullvad.net/download/app/rpm/latest"
+      }
+    }
+  ]
+}

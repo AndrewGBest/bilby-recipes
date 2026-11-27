@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "signal-android",
+  "name": "Signal",
+  "summary": "Private messages and calls. The version from Signal's own website, which updates without Google Play.",
+  "author": "Signal Messenger",
+  "homepage": "https://signal.org/android/apk/",
+  "license": "AGPL-3.0-only",
+  "icon": "https://signal.org/assets/images/favicon/apple-touch-icon.png",
+  "hosts": [
+    "signal.org"
+  ],
+  "version": {
+    "json": "https://updates.signal.org/android/latest.json",
+    "at": "versionName"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://updates.signal.org/android/latest.json",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://updates.signal.org/android/latest.json",
+        "at": "sha256sum"
+      }
+    }
+  ]
+}

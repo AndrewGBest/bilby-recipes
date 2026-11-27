@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "id": "proton-mail",
+  "name": "Proton Mail",
+  "summary": "Encrypted mail and calendar from Proton, as a desktop app.",
+  "author": "Proton",
+  "homepage": "https://proton.me/mail/download",
+  "license": "GPL-3.0-only",
+  "hosts": [
+    "proton.me"
+  ],
+  "version": {
+    "json": "https://proton.me/download/mail/linux/version.json",
+    "at": "Releases.0.Version"
+  },
+  "files": [
+    {
+      "name": "proton-mail-{version}-amd64.deb",
+      "url": {
+        "json": "https://proton.me/download/mail/linux/version.json",
+        "at": "Releases.0.File.0.Url"
+      }
+    },
+    {
+      "name": "proton-mail-{version}.x86_64.rpm",
+      "url": {
+        "json": "https://proton.me/download/mail/linux/version.json",
+        "at": "Releases.0.File.1.Url"
+      }
+    }
+  ]
+}

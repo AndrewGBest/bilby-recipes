@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "proton-pass",
+  "name": "Proton Pass",
+  "summary": "A password manager from Proton, with email aliases.",
+  "author": "Proton",
+  "homepage": "https://proton.me/pass/download",
+  "license": "GPL-3.0-only",
+  "hosts": [
+    "proton.me"
+  ],
+  "version": {
+    "json": "https://proton.me/download/PassDesktop/linux/x64/version.json",
+    "at": "Releases.0.Version"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://proton.me/download/PassDesktop/linux/x64/version.json",
+        "at": "Releases.0.File.0.Url"
+      }
+    },
+    {
+      "url": {
+        "json": "https://proton.me/download/PassDesktop/linux/x64/version.json",
+        "at": "Releases.0.File.1.Url"
+      }
+    }
+  ]
+}

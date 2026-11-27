@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "vivaldi",
+  "name": "Vivaldi",
+  "summary": "A web browser with a great many settings, tab stacking, and mail and a calendar built in.",
+  "author": "Vivaldi Technologies",
+  "homepage": "https://vivaldi.com/download/",
+  "icon": "https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png",
+  "hosts": [
+    "vivaldi.com"
+  ],
+  "version": {
+    "page": "https://vivaldi.com/download/",
+    "find": "vivaldi-stable_([0-9.]+)-1_amd64\\.deb"
+  },
+  "files": [
+    {
+      "url": "https://downloads.vivaldi.com/stable/vivaldi-stable_{version}-1_amd64.deb"
+    },
+    {
+      "url": "https://downloads.vivaldi.com/stable/vivaldi-stable_{version}-1_arm64.deb"
+    },
+    {
+      "url": "https://downloads.vivaldi.com/stable/vivaldi-stable-{version}-1.x86_64.rpm"
+    },
+    {
+      "url": "https://downloads.vivaldi.com/stable/vivaldi-stable-{version}-1.aarch64.rpm"
+    }
+  ]
+}

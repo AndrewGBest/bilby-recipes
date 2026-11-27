@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "vivaldi-android",
+  "name": "Vivaldi",
+  "summary": "A web browser with a great many settings and a built-in ad blocker. The version from Vivaldi's own website.",
+  "author": "Vivaldi Technologies",
+  "homepage": "https://vivaldi.com/download/",
+  "icon": "https://vivaldi.com/wp-content/uploads/cropped-favicon-192x192.png",
+  "hosts": [
+    "vivaldi.com"
+  ],
+  "version": {
+    "page": "https://vivaldi.com/download/",
+    "find": "Vivaldi\\.([0-9.]+)_arm64-v8a\\.apk"
+  },
+  "files": [
+    {
+      "url": "https://downloads.vivaldi.com/stable/Vivaldi.{version}_arm64-v8a.apk"
+    },
+    {
+      "url": "https://downloads.vivaldi.com/stable/Vivaldi.{version}_armeabi-v7a.apk"
+    },
+    {
+      "url": "https://downloads.vivaldi.com/stable/Vivaldi.{version}_x86-64.apk"
+    }
+  ]
+}

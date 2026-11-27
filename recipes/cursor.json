@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "cursor",
+  "name": "Cursor",
+  "summary": "A code editor built around an AI assistant.",
+  "author": "Anysphere",
+  "homepage": "https://www.cursor.com/",
+  "icon": "https://www.cursor.com/marketing-static/icon-192x192-light.png",
+  "hosts": [
+    "cursor.com"
+  ],
+  "version": {
+    "json": "https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=stable",
+    "at": "version"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=stable",
+        "at": "downloadUrl"
+      }
+    },
+    {
+      "url": {
+        "json": "https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=stable",
+        "at": "debUrl"
+      }
+    },
+    {
+      "url": {
+        "json": "https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=stable",
+        "at": "rpmUrl"
+      }
+    },
+    {
+      "url": {
+        "json": "https://www.cursor.com/api/download?platform=linux-arm64&releaseTrack=stable",
+        "at": "downloadUrl"
+      }
+    },
+    {
+      "url": {
+        "json": "https://www.cursor.com/api/download?platform=linux-arm64&releaseTrack=stable",
+        "at": "debUrl"
+      }
+    },
+    {
+      "url": {
+        "json": "https://www.cursor.com/api/download?platform=linux-arm64&releaseTrack=stable",
+        "at": "rpmUrl"
+      }
+    }
+  ]
+}
