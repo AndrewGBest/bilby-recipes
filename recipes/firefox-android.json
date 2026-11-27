@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "firefox-android",
+  "name": "Firefox",
+  "summary": "Mozilla's web browser, with add-ons. The version from Mozilla's own server, for phones without Google Play.",
+  "author": "Mozilla",
+  "homepage": "https://www.mozilla.org/firefox/browsers/mobile/android/",
+  "license": "MPL-2.0",
+  "hosts": [
+    "mozilla.org"
+  ],
+  "version": {
+    "page": "https://ftp.mozilla.org/pub/fenix/releases/",
+    "find": "releases/([0-9.]+)/",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://ftp.mozilla.org/pub/fenix/releases/{version}/android/fenix-{version}-android-arm64-v8a/fenix-{version}.multi.android-arm64-v8a.apk"
+    },
+    {
+      "url": "https://ftp.mozilla.org/pub/fenix/releases/{version}/android/fenix-{version}-android-armeabi-v7a/fenix-{version}.multi.android-armeabi-v7a.apk"
+    },
+    {
+      "url": "https://ftp.mozilla.org/pub/fenix/releases/{version}/android/fenix-{version}-android-x86_64/fenix-{version}.multi.android-x86_64.apk"
+    }
+  ]
+}

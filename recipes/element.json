@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "element",
+  "name": "Element",
+  "summary": "Chat and calls on the Matrix network, with end-to-end encryption.",
+  "author": "Element",
+  "homepage": "https://element.io/download",
+  "license": "AGPL-3.0-only",
+  "hosts": [
+    "element.io"
+  ],
+  "version": {
+    "page": "https://packages.element.io/debian/pool/main/e/element-desktop/",
+    "find": "element-desktop_([0-9.]+)_amd64\\.deb",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://packages.element.io/debian/pool/main/e/element-desktop/element-desktop_{version}_amd64.deb"
+    },
+    {
+      "url": "https://packages.element.io/debian/pool/main/e/element-desktop/element-desktop_{version}_arm64.deb"
+    }
+  ]
+}

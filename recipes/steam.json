@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "steam",
+  "name": "Steam",
+  "summary": "Valve's game store and launcher, as the package Valve itself publishes.",
+  "author": "Valve",
+  "homepage": "https://store.steampowered.com/about/",
+  "hosts": [
+    "steampowered.com"
+  ],
+  "version": {
+    "page": "https://repo.steampowered.com/steam/archive/stable/",
+    "find": "steam-launcher_([0-9.]+)_all\\.deb",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://repo.steampowered.com/steam/archive/stable/steam-launcher_{version}_all.deb"
+    }
+  ]
+}

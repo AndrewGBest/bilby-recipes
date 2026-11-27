@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "spotify",
+  "name": "Spotify",
+  "summary": "Music and podcasts by subscription or with adverts, as the package Spotify itself publishes.",
+  "author": "Spotify",
+  "homepage": "https://www.spotify.com/download/linux/",
+  "hosts": [
+    "spotify.com"
+  ],
+  "version": {
+    "page": "https://repository.spotify.com/pool/non-free/s/spotify-client/",
+    "find": "spotify-client_([0-9.]+)\\.g[0-9a-f]+(?:-[0-9]+)?_amd64\\.deb",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": {
+        "page": "https://repository.spotify.com/pool/non-free/s/spotify-client/",
+        "find": "href=\"(spotify-client_{version}\\.g[0-9a-f]+(?:-[0-9]+)?_amd64\\.deb)\""
+      }
+    }
+  ]
+}

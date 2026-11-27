@@ -21,6 +21,12 @@
       }
     },
     {
+      "name": "discord-{version}.x86_64.rpm",
+      "url": {
+        "redirect": "https://discord.com/api/download?platform=linux&format=rpm"
+      }
+    },
+    {
       "name": "discord-{version}-linux-x86_64.tar.gz",
       "url": {
         "redirect": "https://discord.com/api/download?platform=linux&format=tar.gz"

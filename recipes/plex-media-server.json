@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "plex-media-server",
+  "name": "Plex Media Server",
+  "summary": "Serves your own films, series and music to Plex apps on your other devices.",
+  "author": "Plex",
+  "homepage": "https://www.plex.tv/media-server-downloads/",
+  "hosts": [
+    "plex.tv"
+  ],
+  "version": {
+    "json": "https://plex.tv/api/downloads/5.json",
+    "at": "computer.Linux.version"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://plex.tv/api/downloads/5.json",
+        "at": "computer.Linux.releases.1.url"
+      }
+    },
+    {
+      "url": {
+        "json": "https://plex.tv/api/downloads/5.json",
+        "at": "computer.Linux.releases.2.url"
+      }
+    },
+    {
+      "url": {
+        "json": "https://plex.tv/api/downloads/5.json",
+        "at": "computer.Linux.releases.5.url"
+      }
+    }
+  ]
+}

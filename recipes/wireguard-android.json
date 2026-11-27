@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "wireguard-android",
+  "name": "WireGuard",
+  "summary": "Connect to a WireGuard VPN. The version from WireGuard's own server.",
+  "author": "WireGuard",
+  "homepage": "https://www.wireguard.com/install/",
+  "license": "Apache-2.0",
+  "hosts": [
+    "wireguard.com"
+  ],
+  "version": {
+    "page": "https://download.wireguard.com/android-client/",
+    "find": "com\\.wireguard\\.android-([0-9.]+)\\.apk",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://download.wireguard.com/android-client/com.wireguard.android-{version}.apk"
+    }
+  ]
+}
