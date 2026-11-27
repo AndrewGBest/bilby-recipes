@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "id": "visual-studio-code",
+  "name": "Visual Studio Code",
+  "summary": "Microsoft's code editor, as the packages Microsoft itself publishes.",
+  "author": "Microsoft",
+  "homepage": "https://code.visualstudio.com/",
+  "hosts": [
+    "visualstudio.com",
+    "microsoft.com"
+  ],
+  "version": {
+    "json": "https://update.code.visualstudio.com/api/update/linux-x64/stable/latest",
+    "at": "productVersion"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest",
+        "at": "sha256hash"
+      }
+    },
+    {
+      "url": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-rpm-x64/stable/latest",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-rpm-x64/stable/latest",
+        "at": "sha256hash"
+      }
+    },
+    {
+      "name": "code-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-x64/stable/latest",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-x64/stable/latest",
+        "at": "sha256hash"
+      }
+    },
+    {
+      "url": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-deb-arm64/stable/latest",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-deb-arm64/stable/latest",
+        "at": "sha256hash"
+      }
+    },
+    {
+      "url": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-rpm-arm64/stable/latest",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-rpm-arm64/stable/latest",
+        "at": "sha256hash"
+      }
+    },
+    {
+      "name": "code-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-arm64/stable/latest",
+        "at": "url"
+      },
+      "sha256": {
+        "json": "https://update.code.visualstudio.com/api/update/linux-arm64/stable/latest",
+        "at": "sha256hash"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "slack",
+  "name": "Slack",
+  "summary": "Chat for teams, in channels and direct messages.",
+  "author": "Slack Technologies",
+  "homepage": "https://slack.com/downloads/linux",
+  "hosts": [
+    "slack.com",
+    "slack-edge.com"
+  ],
+  "version": {
+    "json": "https://slack.com/api/desktop.latestRelease?arch=x64&variant=deb",
+    "at": "version"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://slack.com/api/desktop.latestRelease?arch=x64&variant=deb",
+        "at": "download_url"
+      }
+    },
+    {
+      "url": {
+        "json": "https://slack.com/api/desktop.latestRelease?arch=x64&variant=rpm",
+        "at": "download_url"
+      }
+    }
+  ]
+}

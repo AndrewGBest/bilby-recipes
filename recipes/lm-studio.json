@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "lm-studio",
+  "name": "LM Studio",
+  "summary": "Run large language models on your own computer.",
+  "author": "Element Labs",
+  "homepage": "https://lmstudio.ai/",
+  "hosts": [
+    "lmstudio.ai"
+  ],
+  "version": {
+    "redirect": "https://lmstudio.ai/download/latest/linux/x64",
+    "find": "LM-Studio-([0-9.-]+)-x64"
+  },
+  "files": [
+    {
+      "name": "LM-Studio-{version}-x86_64.AppImage",
+      "url": {
+        "redirect": "https://lmstudio.ai/download/latest/linux/x64"
+      }
+    }
+  ]
+}

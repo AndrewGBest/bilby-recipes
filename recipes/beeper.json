@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "beeper",
+  "name": "Beeper",
+  "summary": "One inbox for WhatsApp, Telegram, Signal, Messenger and other chat networks.",
+  "author": "Automattic",
+  "homepage": "https://www.beeper.com/download",
+  "hosts": [
+    "beeper.com"
+  ],
+  "version": {
+    "redirect": "https://api.beeper.com/desktop/download/linux/x64/stable/com.automattic.beeper.desktop",
+    "find": "Beeper-([0-9.]+)-x86_64"
+  },
+  "files": [
+    {
+      "url": {
+        "redirect": "https://api.beeper.com/desktop/download/linux/x64/stable/com.automattic.beeper.desktop"
+      }
+    }
+  ]
+}

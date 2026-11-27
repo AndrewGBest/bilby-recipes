@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "datagrip",
+  "name": "DataGrip",
+  "summary": "A tool for working with databases and SQL.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/datagrip/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=DG&latest=true&type=release",
+    "at": "DG.0.version"
+  },
+  "files": [
+    {
+      "name": "datagrip-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=DG&latest=true&type=release",
+        "at": "DG.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/datagrip/datagrip-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "datagrip-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=DG&latest=true&type=release",
+        "at": "DG.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/datagrip/datagrip-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}

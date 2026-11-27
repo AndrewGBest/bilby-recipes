@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "docker-desktop",
+  "name": "Docker Desktop",
+  "summary": "Build and run containers, with a window to manage them.",
+  "author": "Docker",
+  "homepage": "https://www.docker.com/products/docker-desktop/",
+  "hosts": [
+    "docker.com"
+  ],
+  "version": {
+    "page": "https://desktop.docker.com/linux/main/amd64/appcast.xml",
+    "find": "Version ([0-9.]+) \\("
+  },
+  "files": [
+    {
+      "name": "docker-desktop-{version}-amd64.deb",
+      "url": {
+        "page": "https://desktop.docker.com/linux/main/amd64/appcast.xml",
+        "find": "<link>(https://[^<]+\\.deb)</link>"
+      }
+    }
+  ]
+}

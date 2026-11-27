@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "pycharm",
+  "name": "PyCharm",
+  "summary": "An IDE for Python.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/pycharm/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=PCP&latest=true&type=release",
+    "at": "PCP.0.version"
+  },
+  "files": [
+    {
+      "name": "pycharm-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=PCP&latest=true&type=release",
+        "at": "PCP.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/python/pycharm-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "pycharm-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=PCP&latest=true&type=release",
+        "at": "PCP.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/python/pycharm-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}

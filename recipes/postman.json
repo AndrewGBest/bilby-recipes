@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "postman",
+  "name": "Postman",
+  "summary": "Build, test and document APIs.",
+  "author": "Postman",
+  "homepage": "https://www.postman.com/downloads/",
+  "hosts": [
+    "postman.com",
+    "pstmn.io"
+  ],
+  "version": {
+    "json": "https://dl.pstmn.io/changelog?channel=stable&platform=linux64",
+    "at": "changelog.0.name"
+  },
+  "files": [
+    {
+      "name": "postman-{version}-linux-x86_64.tar.gz",
+      "url": "https://dl.pstmn.io/download/version/{version}/linux64"
+    },
+    {
+      "name": "postman-{version}-linux-aarch64.tar.gz",
+      "url": "https://dl.pstmn.io/download/version/{version}/linux_arm64"
+    }
+  ]
+}

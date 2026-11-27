@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "vlc-android",
+  "name": "VLC",
+  "summary": "Plays almost any video or music file, and streams. The version from VideoLAN's own website.",
+  "author": "VideoLAN",
+  "homepage": "https://www.videolan.org/vlc/download-android.html",
+  "license": "GPL-2.0-or-later",
+  "hosts": [
+    "videolan.org"
+  ],
+  "version": {
+    "page": "https://get.videolan.org/vlc-android/",
+    "find": "href=\"([0-9.]+)/\"",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://get.videolan.org/vlc-android/{version}/VLC-Android-{version}-arm64-v8a.apk"
+    },
+    {
+      "url": "https://get.videolan.org/vlc-android/{version}/VLC-Android-{version}-armeabi-v7a.apk"
+    },
+    {
+      "url": "https://get.videolan.org/vlc-android/{version}/VLC-Android-{version}-x86_64.apk"
+    }
+  ]
+}

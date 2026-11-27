@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "dropbox",
+  "name": "Dropbox",
+  "summary": "Keep a folder in step with your Dropbox storage.",
+  "author": "Dropbox",
+  "homepage": "https://www.dropbox.com/install-linux",
+  "hosts": [
+    "dropbox.com"
+  ],
+  "version": {
+    "page": "https://linux.dropbox.com/packages/ubuntu/",
+    "find": "dropbox_([0-9.]+)_amd64\\.deb",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://linux.dropbox.com/packages/ubuntu/dropbox_{version}_amd64.deb"
+    }
+  ]
+}

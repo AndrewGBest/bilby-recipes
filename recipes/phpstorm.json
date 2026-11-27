@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "phpstorm",
+  "name": "PhpStorm",
+  "summary": "An IDE for PHP.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/phpstorm/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=PS&latest=true&type=release",
+    "at": "PS.0.version"
+  },
+  "files": [
+    {
+      "name": "phpstorm-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=PS&latest=true&type=release",
+        "at": "PS.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/webide/PhpStorm-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "phpstorm-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=PS&latest=true&type=release",
+        "at": "PS.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/webide/PhpStorm-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}

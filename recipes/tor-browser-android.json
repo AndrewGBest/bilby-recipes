@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "tor-browser-android",
+  "name": "Tor Browser",
+  "summary": "A web browser that sends everything through the Tor network. The version from the Tor Project's own website.",
+  "author": "The Tor Project",
+  "homepage": "https://www.torproject.org/download/",
+  "license": "MPL-2.0",
+  "hosts": [
+    "torproject.org"
+  ],
+  "version": {
+    "json": "https://aus1.torproject.org/torbrowser/update_3/release/download-android-aarch64.json",
+    "at": "version"
+  },
+  "files": [
+    {
+      "url": {
+        "json": "https://aus1.torproject.org/torbrowser/update_3/release/download-android-aarch64.json",
+        "at": "binary"
+      }
+    },
+    {
+      "url": {
+        "json": "https://aus1.torproject.org/torbrowser/update_3/release/download-android-armv7.json",
+        "at": "binary"
+      }
+    },
+    {
+      "url": {
+        "json": "https://aus1.torproject.org/torbrowser/update_3/release/download-android-x86_64.json",
+        "at": "binary"
+      }
+    }
+  ]
+}

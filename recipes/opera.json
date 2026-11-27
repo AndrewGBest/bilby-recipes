@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "opera",
+  "name": "Opera",
+  "summary": "A web browser with a sidebar for messengers and a built-in VPN.",
+  "author": "Opera",
+  "homepage": "https://www.opera.com/download",
+  "hosts": [
+    "opera.com"
+  ],
+  "version": {
+    "page": "https://get.opera.com/pub/opera/desktop/",
+    "find": "href=\"([0-9.]+)/\"",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": "https://get.opera.com/pub/opera/desktop/{version}/linux/opera-stable_{version}_amd64.deb"
+    },
+    {
+      "url": "https://get.opera.com/pub/opera/desktop/{version}/linux/opera-stable_{version}_amd64.rpm"
+    }
+  ]
+}

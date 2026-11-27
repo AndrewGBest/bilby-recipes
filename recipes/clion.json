@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "clion",
+  "name": "CLion",
+  "summary": "An IDE for C and C++.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/clion/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=CL&latest=true&type=release",
+    "at": "CL.0.version"
+  },
+  "files": [
+    {
+      "name": "clion-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=CL&latest=true&type=release",
+        "at": "CL.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/cpp/CLion-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "clion-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=CL&latest=true&type=release",
+        "at": "CL.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/cpp/CLion-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}

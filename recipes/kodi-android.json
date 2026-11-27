@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "id": "kodi-android",
+  "name": "Kodi",
+  "summary": "A media centre for your own films, series, music and photos, made for a TV and a remote.",
+  "author": "Kodi Foundation",
+  "homepage": "https://kodi.tv/download/android/",
+  "license": "GPL-2.0-or-later",
+  "hosts": [
+    "kodi.tv"
+  ],
+  "version": {
+    "page": "https://mirrors.kodi.tv/releases/android/arm64-v8a/",
+    "find": "kodi-([0-9.]+)-[A-Za-z]+-arm64-v8a\\.apk",
+    "pick": "newest"
+  },
+  "files": [
+    {
+      "url": {
+        "page": "https://mirrors.kodi.tv/releases/android/arm64-v8a/",
+        "find": "href=\"(kodi-{version}-[A-Za-z]+-arm64-v8a\\.apk)\""
+      }
+    },
+    {
+      "url": {
+        "page": "https://mirrors.kodi.tv/releases/android/arm/",
+        "find": "href=\"(kodi-{version}-[A-Za-z]+-armeabi-v7a\\.apk)\""
+      }
+    }
+  ]
+}

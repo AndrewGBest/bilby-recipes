@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "goland",
+  "name": "GoLand",
+  "summary": "An IDE for Go.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/goland/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=GO&latest=true&type=release",
+    "at": "GO.0.version"
+  },
+  "files": [
+    {
+      "name": "goland-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=GO&latest=true&type=release",
+        "at": "GO.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/go/goland-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "goland-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=GO&latest=true&type=release",
+        "at": "GO.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/go/goland-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}

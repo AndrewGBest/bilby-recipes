@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "zoom-android",
+  "name": "Zoom",
+  "summary": "Video meetings, calls and chat. The version from Zoom's own website.",
+  "author": "Zoom Communications",
+  "homepage": "https://zoom.us/download",
+  "hosts": [
+    "zoom.us"
+  ],
+  "version": {
+    "redirect": "https://zoom.us/client/latest/zoom.apk",
+    "find": "/prod/([0-9.]+)/"
+  },
+  "files": [
+    {
+      "name": "zoom-{version}.apk",
+      "url": "https://zoom.us/client/latest/zoom.apk"
+    }
+  ]
+}

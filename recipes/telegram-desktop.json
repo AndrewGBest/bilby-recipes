@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "telegram-desktop",
+  "name": "Telegram",
+  "summary": "Messages, groups and channels, synced across devices.",
+  "author": "Telegram",
+  "homepage": "https://desktop.telegram.org/",
+  "license": "GPL-3.0-or-later",
+  "hosts": [
+    "telegram.org"
+  ],
+  "version": {
+    "redirect": "https://telegram.org/dl/desktop/linux",
+    "find": "-([0-9.]+)\\.tar\\.xz"
+  },
+  "files": [
+    {
+      "name": "telegram-{version}-linux-x86_64.tar.xz",
+      "url": {
+        "redirect": "https://telegram.org/dl/desktop/linux"
+      }
+    }
+  ]
+}

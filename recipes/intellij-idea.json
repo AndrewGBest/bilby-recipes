@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "intellij-idea",
+  "name": "IntelliJ IDEA",
+  "summary": "An IDE for Java and Kotlin.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/idea/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=IIU&latest=true&type=release",
+    "at": "IIU.0.version"
+  },
+  "files": [
+    {
+      "name": "intellij-idea-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=IIU&latest=true&type=release",
+        "at": "IIU.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/idea/idea-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "intellij-idea-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=IIU&latest=true&type=release",
+        "at": "IIU.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/idea/idea-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}

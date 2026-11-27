@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "zotero",
+  "name": "Zotero",
+  "summary": "Collect, organise and cite research sources.",
+  "author": "Corporation for Digital Scholarship",
+  "homepage": "https://www.zotero.org/download/",
+  "license": "AGPL-3.0-only",
+  "hosts": [
+    "zotero.org"
+  ],
+  "version": {
+    "redirect": "https://www.zotero.org/download/client/dl?channel=release&platform=linux-x86_64",
+    "find": "Zotero-([0-9.]+)_linux"
+  },
+  "files": [
+    {
+      "url": {
+        "redirect": "https://www.zotero.org/download/client/dl?channel=release&platform=linux-x86_64"
+      }
+    },
+    {
+      "url": {
+        "redirect": "https://www.zotero.org/download/client/dl?channel=release&platform=linux-arm64"
+      }
+    }
+  ]
+}

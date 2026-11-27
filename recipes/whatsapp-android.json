@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "whatsapp-android",
+  "name": "WhatsApp",
+  "summary": "Messages and calls. The version from WhatsApp's own website, for phones without Google Play.",
+  "author": "WhatsApp",
+  "homepage": "https://www.whatsapp.com/android",
+  "hosts": [
+    "whatsapp.com",
+    "whatsapp.net"
+  ],
+  "version": {
+    "page": "https://www.whatsapp.com/android",
+    "find": "Version ([0-9.]+)"
+  },
+  "files": [
+    {
+      "name": "WhatsApp-{version}.apk",
+      "url": {
+        "page": "https://www.whatsapp.com/android",
+        "find": "href=\"(https://scontent\\.whatsapp\\.net/[^\"]+\\.apk[^\"]*)\""
+      }
+    }
+  ]
+}

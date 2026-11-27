@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "rustrover",
+  "name": "RustRover",
+  "summary": "An IDE for Rust.",
+  "author": "JetBrains",
+  "homepage": "https://www.jetbrains.com/rustrover/",
+  "hosts": [
+    "jetbrains.com"
+  ],
+  "version": {
+    "json": "https://data.services.jetbrains.com/products/releases?code=RR&latest=true&type=release",
+    "at": "RR.0.version"
+  },
+  "files": [
+    {
+      "name": "rustrover-{version}-linux-x86_64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=RR&latest=true&type=release",
+        "at": "RR.0.downloads.linux.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/rustrover/RustRover-{version}.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    },
+    {
+      "name": "rustrover-{version}-linux-aarch64.tar.gz",
+      "url": {
+        "json": "https://data.services.jetbrains.com/products/releases?code=RR&latest=true&type=release",
+        "at": "RR.0.downloads.linuxARM64.link"
+      },
+      "sha256": {
+        "page": "https://download.jetbrains.com/rustrover/RustRover-{version}-aarch64.tar.gz.sha256",
+        "find": "^([0-9a-f]{64})"
+      }
+    }
+  ]
+}
