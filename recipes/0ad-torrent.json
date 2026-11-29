@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "0ad-torrent",
+  "name": "0 A.D. (by torrent)",
+  "summary": "A free strategy game of ancient warfare, fetched through its makers' own torrents.",
+  "author": "Wildfire Games",
+  "homepage": "https://play0ad.com/",
+  "license": "GPL-2.0-or-later",
+  "category": "Games",
+  "hosts": ["wildfiregames.com", "play0ad.com"],
+  "version": { "page": "https://releases.wildfiregames.com/", "find": "0ad-(0\\.[0-9.]+)-x86_64\\.AppImage\\.torrent", "pick": "newest" },
+  "files": [
+    { "url": "https://releases.wildfiregames.com/0ad-{version}-x86_64.AppImage.torrent" },
+    { "url": "https://releases.wildfiregames.com/0ad-{version}-win64.exe.torrent" },
+    { "url": "https://releases.wildfiregames.com/0ad-{version}-macos-aarch64.dmg.torrent" },
+    { "url": "https://releases.wildfiregames.com/0ad-{version}-macos-x86_64.dmg.torrent" }
+  ]
+}

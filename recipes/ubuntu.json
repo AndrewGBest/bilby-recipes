@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "ubuntu",
+  "name": "Ubuntu",
+  "summary": "The Ubuntu operating system for desktops and laptops, as an image to install from.",
+  "author": "Canonical",
+  "homepage": "https://ubuntu.com/download/desktop",
+  "license": "GPL-2.0-or-later",
+  "category": "Operating systems",
+  "hosts": ["ubuntu.com"],
+  "version": { "page": "https://releases.ubuntu.com/", "find": "href=\"([0-9]+\\.[0-9]+(?:\\.[0-9]+)?)/\"", "pick": "newest" },
+  "files": [
+    { "url": "https://releases.ubuntu.com/{version}/ubuntu-{version}-desktop-amd64.iso.torrent" }
+  ]
+}

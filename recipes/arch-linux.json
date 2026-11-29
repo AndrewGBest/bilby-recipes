@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "arch-linux",
+  "name": "Arch Linux",
+  "summary": "The Arch Linux operating system, as an image to install from.",
+  "author": "Arch Linux",
+  "homepage": "https://archlinux.org/download/",
+  "license": "GPL-2.0-or-later",
+  "category": "Operating systems",
+  "hosts": ["archlinux.org"],
+  "version": { "page": "https://archlinux.org/download/", "find": "releng/releases/([0-9.]+)/torrent/" },
+  "files": [
+    { "name": "archlinux-{version}-x86_64.iso.torrent",
+      "url": "https://archlinux.org/releng/releases/{version}/torrent/" }
+  ]
+}

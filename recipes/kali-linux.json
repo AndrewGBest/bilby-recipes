@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "kali-linux",
+  "name": "Kali Linux",
+  "summary": "The Kali Linux operating system for security testing, as an image to install from.",
+  "author": "OffSec",
+  "homepage": "https://www.kali.org/get-kali/",
+  "license": "GPL-3.0-or-later",
+  "category": "Operating systems",
+  "hosts": ["kali.org"],
+  "version": { "page": "https://cdimage.kali.org/current/", "find": "kali-linux-([0-9.a-z]+)-installer-amd64\\.iso\\.torrent" },
+  "files": [
+    { "url": "https://cdimage.kali.org/current/kali-linux-{version}-installer-amd64.iso.torrent" },
+    { "url": "https://cdimage.kali.org/current/kali-linux-{version}-installer-arm64.iso.torrent" }
+  ]
+}
