@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "fedora-workstation",
   "name": "Fedora Workstation",
   "summary": "The Fedora operating system for desktops and laptops, as an image to install from.",

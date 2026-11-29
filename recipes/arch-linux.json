@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "arch-linux",
   "name": "Arch Linux",
   "summary": "The Arch Linux operating system, as an image to install from.",

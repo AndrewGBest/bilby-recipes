@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "linux-mint",
   "name": "Linux Mint",
   "summary": "The Linux Mint operating system with the Cinnamon desktop, as an image to install from.",

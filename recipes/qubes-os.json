@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "qubes-os",
   "name": "Qubes OS",
   "summary": "An operating system that keeps each task in a compartment of its own, as an image to install from.",

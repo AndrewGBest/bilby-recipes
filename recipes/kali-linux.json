@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "kali-linux",
   "name": "Kali Linux",
   "summary": "The Kali Linux operating system for security testing, as an image to install from.",

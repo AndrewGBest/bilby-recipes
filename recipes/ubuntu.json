@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "ubuntu",
   "name": "Ubuntu",
   "summary": "The Ubuntu operating system for desktops and laptops, as an image to install from.",
