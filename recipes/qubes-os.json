@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "qubes-os",
+  "name": "Qubes OS",
+  "summary": "An operating system that keeps each task in a compartment of its own, as an image to install from.",
+  "author": "The Qubes OS Project",
+  "homepage": "https://www.qubes-os.org/downloads/",
+  "license": "GPL-2.0-only",
+  "category": "Operating systems",
+  "hosts": ["qubes-os.org", "kernel.org"],
+  "version": { "page": "https://www.qubes-os.org/downloads/", "find": "Qubes-R([0-9]+\\.[0-9]+\\.[0-9]+)-x86_64\\.torrent" },
+  "files": [
+    { "name": "Qubes-R{version}-x86_64.iso.torrent",
+      "url": "https://mirrors.edge.kernel.org/qubes/iso/Qubes-R{version}-x86_64.torrent" }
+  ]
+}
