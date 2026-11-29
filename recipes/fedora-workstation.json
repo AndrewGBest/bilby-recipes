@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "fedora-workstation",
+  "name": "Fedora Workstation",
+  "summary": "The Fedora operating system for desktops and laptops, as an image to install from.",
+  "author": "The Fedora Project",
+  "homepage": "https://fedoraproject.org/workstation/",
+  "license": "MIT",
+  "category": "Operating systems",
+  "hosts": ["fedoraproject.org"],
+  "version": { "page": "https://torrent.fedoraproject.org/torrents/", "find": "Fedora-Workstation-Live-x86_64-([0-9]+)\\.torrent", "pick": "newest" },
+  "files": [
+    { "name": "Fedora-Workstation-Live-x86_64-{version}.iso.torrent",
+      "url": "https://torrent.fedoraproject.org/torrents/Fedora-Workstation-Live-x86_64-{version}.torrent" },
+    { "name": "Fedora-Workstation-Live-aarch64-{version}.iso.torrent",
+      "url": "https://torrent.fedoraproject.org/torrents/Fedora-Workstation-Live-aarch64-{version}.torrent" }
+  ]
+}

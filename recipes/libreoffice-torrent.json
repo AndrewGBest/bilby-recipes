@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "libreoffice-torrent",
+  "name": "LibreOffice (by torrent)",
+  "summary": "The free office suite, fetched through its makers' own torrents.",
+  "author": "The Document Foundation",
+  "homepage": "https://www.libreoffice.org/download/download-libreoffice/",
+  "license": "MPL-2.0",
+  "category": "Office",
+  "hosts": ["libreoffice.org", "documentfoundation.org"],
+  "version": { "page": "https://download.documentfoundation.org/libreoffice/stable/", "find": "href=\"([0-9]+\\.[0-9]+\\.[0-9]+)/\"", "pick": "newest" },
+  "files": [
+    { "url": "https://download.documentfoundation.org/libreoffice/stable/{version}/win/x86_64/LibreOffice_{version}_Win_x86-64.msi.torrent" },
+    { "url": "https://download.documentfoundation.org/libreoffice/stable/{version}/deb/x86_64/LibreOffice_{version}_Linux_x86-64_deb.tar.gz.torrent" },
+    { "url": "https://download.documentfoundation.org/libreoffice/stable/{version}/rpm/x86_64/LibreOffice_{version}_Linux_x86-64_rpm.tar.gz.torrent" },
+    { "url": "https://download.documentfoundation.org/libreoffice/stable/{version}/mac/aarch64/LibreOffice_{version}_MacOS_aarch64.dmg.torrent" }
+  ]
+}
