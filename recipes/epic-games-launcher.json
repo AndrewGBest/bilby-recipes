@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "epic-games-launcher",
+  "name": "Epic Games Launcher",
+  "summary": "Epic's games store and library. The Linux version, which Epic calls a preview.",
+  "author": "Epic Games",
+  "homepage": "https://launcher.epicgames.com/",
+  "hosts": [
+    "epicgames.com"
+  ],
+  "version": {
+    "redirect": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.deb",
+    "find": "/EGLv2/([0-9.]+)"
+  },
+  "files": [
+    {
+      "name": "EpicGamesLauncher-{version}-x86_64.AppImage",
+      "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.AppImage"
+    },
+    {
+      "name": "EpicGamesLauncher-{version}-x86_64.deb",
+      "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.deb"
+    }
+  ]
+}
